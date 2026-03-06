@@ -1,0 +1,69 @@
+@import url(https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap); 
+
+#banner {
+    background-image: url(/src/assets/midia/banner.resumo.jpg);
+    background-position: 50% 50%;
+    background-size: cover;
+    width: 100%;
+    height: 800px;
+}
+
+#trailer-container {
+    width: 100%;
+    height: 400px;
+    display:flex;
+    justify-content: center;
+    background-color: black;
+}
+
+.content {
+    width: 60% ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.trailer {
+    width: 50%;
+}
+
+#sinopse {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 30px;
+}
+
+.description {
+    color: white;
+    font-size: 19px;
+    font-family: "Kdam Thmor Pro", sans-serif;
+    width: 70%;
+}
+
+.button {
+    width:200px; 
+    height: 60px;
+    background-color: #ff0000;
+    color: white; 
+    padding: 1px 2px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .8s;
+    font-size: 18px;
+    display: grid;
+    justify-content: center;
+    font-weight: bold;
+    border: none;
+    outline: none; 
+    margin-top: 25px;
+    align-items: center;
+}
+
+.button:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+    

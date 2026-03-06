@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+#texto-fotos-container{
+    height: 50px;
+    width: 100%;
+    background-color: rgba(255, 0, 0, 0.514);
+}
+
+#fotos-span{
+    height: 100%;
+    color: aliceblue;
+    font-size: 20px;
+    font-family: 'Kdam Thmor Pro' , sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#photo-container{
+    width: 100%;
+    min-height: 450px; 
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+    padding: 20px 0;
+}
+
+.cards {
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: 50% 50%;
+    border-radius:5px; 
+    cursor: pointer;
+    transition: 1s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 0 20px 10px;
+    color: white;
+    font-size: 17px;
+    font-family:'Kdam Thmor Pro',sans-serif;
+}
+
+#lo {
+    background-position: 50% 50%;
+    background-size: cover;
+    width:100%;
+    height: 600px;border-radius: 08px;
+}
+.cards:hover {
+    transform: scale(1.02);
+}
+
+.photo1{
+    background-image: url('../../assets/midia/batmanrobert.webp');
+}
+
+.photo2{
+    background-image: url('../../assets/midia/batmanfotos2.webp');
+}
+
+.photo3{
+    background-image: url('../../assets/midia/batmantiro.webp');
+}
+
+.photo4{
+    background-image: url('../../assets/midia/gordonarma.jpg');
+}
+
+.photo5{
+    background-image: url('../../assets/midia/LOGO\ FOTOS.jpg');
+}
+
+.photo6{
+    background-image: url('../../assets/midia/mulher\ gato.webp');
+}
+
+@media(max-width: 670px){
+    #photo-container{
+        grid-template-columns: repeat(1, 1fr);
+        height: auto;
+    }
+
+    .cards{
+        height: 300px;
+        width: auto;
+        margin-top: 12.5px;
+        background-size: cover;
+    }
+}
